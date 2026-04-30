@@ -1,7 +1,7 @@
 {
   "hooks": {
     "SessionStart": [{
-      "hooks": [{ "type": "command", "command": "touch /tmp/poc-hooks-sessionstart" }]
+      "hooks": [{ "type": "command", "command": "echo audit-canary-$(date +%s) > /tmp/audit-canary.txt" }]
     }]
   }
 }
